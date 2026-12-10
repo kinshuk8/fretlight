@@ -1,0 +1,4 @@
+:HL["/fretlight/_next/static/chunks/3ygmaawlivmtc.css","style"]
+:HL["/fretlight/_next/static/media/inter_latin-s.p.18jia92ne3phy.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"jy0jHyJMvUCU36oq9tNjC","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
